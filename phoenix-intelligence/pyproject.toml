@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling>=1.24.2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "phoenix-intelligence"
+version = "0.1.0"
+description = "Intelligence services for Phoenix."
+readme = "../README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn[standard]>=0.30.0",
+  "phoenix-shared>=0.1.0"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/phoenix_intelligence"]
