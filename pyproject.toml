@@ -34,6 +34,9 @@ target-version = "py310"
 # Keep the lint set small and readable for the skeleton.
 select = ["E", "F", "I"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["phoenix_core", "phoenix_intelligence", "shared", "infra"]
+
 [tool.mypy]
 # Strict type checking for all packages.
 python_version = "3.10"

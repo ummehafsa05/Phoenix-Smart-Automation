@@ -22,9 +22,9 @@ def test_core_does_not_import_intelligence() -> None:
 
 def test_shared_importable_by_core_and_intelligence() -> None:
     """Ensure shared can be imported by core and intelligence."""
-    from shared.schemas import TestCase
     from phoenix_core import PhoenixClient
     from phoenix_intelligence.app.main import app
+    from shared.schemas import TestCase
 
     _ = TestCase(
         id="tc-000",
