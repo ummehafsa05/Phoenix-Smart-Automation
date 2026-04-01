@@ -4,7 +4,7 @@ from shared.schemas.api_contracts import (
     GenerateAutomationRequest,
     GenerateAutomationResponse,
     GenerateTestCasesRequest,
-    GenerateTestCasesResponse
+    GenerateTestCasesResponse,
 )
 from shared.schemas.locator import Locator
 from shared.schemas.page_object import PageObject
@@ -18,5 +18,5 @@ __all__ = [
     "GenerateTestCasesResponse",
     "Locator",
     "PageObject",
-    "TestCase"
+    "TestCase",
 ]

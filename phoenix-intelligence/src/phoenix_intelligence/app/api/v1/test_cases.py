@@ -19,6 +19,6 @@ async def generate_test_cases(payload: GenerateTestCasesRequest) -> GenerateTest
         steps=["Open app", "Perform action", "Verify result"],
         expected_result="Action succeeds",
         type="functional",
-        priority="medium"
+        priority="medium",
     )
     return GenerateTestCasesResponse(test_cases=[test_case])

@@ -33,7 +33,7 @@ def test_shared_importable_by_core_and_intelligence() -> None:
         steps=[],
         expected_result="ok",
         type="smoke",
-        priority="low"
+        priority="low",
     )
     _ = PhoenixClient()
     _ = app
